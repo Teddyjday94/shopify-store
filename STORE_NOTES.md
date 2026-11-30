@@ -466,6 +466,13 @@ Monster of the Week (held: resembles a trademarked character).
   14.92 + 2 x 2.99; joggers $17.74), so descriptions say 1-2 weeks. In the Holiday Sale. Known gap: the theme's
   matching-sweatpants card on fleece hoodies points to the Printify '<Name> Sweatpants' (title/tag match), not the
   Fleece Joggers; fix needs a snippet change (prefer 'fleece joggers' for 'fleece hoodie') in a theme copy.
+- 2026-11-30: 'My Other Outfit Is Also Black Blue Varsity Jacket' set to DRAFT (owner: a blue jacket contradicts the
+  joke). Navy colour removed from 'My Other Outfit Is Also Black Women's Tee' (Printify 6af3786584c3e9e3630d8d74: Navy
+  variants disabled; Shopify Navy variants + navy photo removed), Black only now. Varsity card previews re-ordered
+  (owner: grid looked monotonous; every Blue Varsity led with the identical plain navy front): each jacket now leads
+  with its BACK print, front of the same colour second (hover). Fleeced colours rotate per design (Born Ready red,
+  Fallen black, Flow green, Queen coffee, Main Character red, No Signal green, I Paused coffee, My Other Outfit black,
+  Out of Orbit red, Final Boss green); Blue Varsity alternates navy / light blue. Variant photo links unchanged.
 - 2026-11-23 (later): owner no longer wants the fleece set; all 14 Fleece Hoodies/Joggers set back to DRAFT (not deleted).
 - 2026-11-23 (later): owner asked to delete the fleece set; all 14 Fleece Hoodies/Joggers deleted from Shopify. If
   Tapstitch re-syncs them, remove the designs in the Tapstitch app.
