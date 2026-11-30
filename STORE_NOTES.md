@@ -473,6 +473,13 @@ Monster of the Week (held: resembles a trademarked character).
   with its BACK print, front of the same colour second (hover). Fleeced colours rotate per design (Born Ready red,
   Fallen black, Flow green, Queen coffee, Main Character red, No Signal green, I Paused coffee, My Other Outfit black,
   Out of Orbit red, Final Boss green); Blue Varsity alternates navy / light blue. Variant photo links unchanged.
+- 2026-11-30: Legends Never Die varsity backs (Born Ready, Fallen Not Finished, Going With the Flow, Queen Forever; both
+  the fleeced and Blue jackets) still carry the old hard-edged rectangle painting; the tees/hoodies moved to the
+  '<slug>-natural-border-final-5500.png' art (Printify, 2026-11-27). New DTF backs: designs/tapstitch-2026/
+  varsity-legends/make.py (colour kept, alpha cut hard at 50%, no black flatten, since the jackets come in red/
+  green/coffee/light blue), ~29x44 cm at 300 dpi, ~19 MB each. Uploaded to Shopify Files as
+  legends-varsity-<slug>-back.png for the owner to swap in the Tapstitch app (no Tapstitch API here); after that,
+  Tapstitch regenerates the mockups and the card order from 2026-11-30 may need redoing.
 - 2026-11-23 (later): owner no longer wants the fleece set; all 14 Fleece Hoodies/Joggers set back to DRAFT (not deleted).
 - 2026-11-23 (later): owner asked to delete the fleece set; all 14 Fleece Hoodies/Joggers deleted from Shopify. If
   Tapstitch re-syncs them, remove the designs in the Tapstitch app.
