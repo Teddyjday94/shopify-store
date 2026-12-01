@@ -10,11 +10,11 @@ Facts worth remembering between sessions. Update as things change.
 
 ## Pricing (2XL same price as other sizes)
 - 2026-12-01 owner's call: flat prices for every size and colour (printify/flat_prices.py, Printify + Shopify via
-  variants-only republish): tees $19.99, hoodies $29.99 (Sleeve Edition hoodie included), crewnecks $25.99.
-  No Signal Long Sleeve Tee left at $37: it costs up to $21.93, so $19.99 would lose money.
-- Tees (unisex and women's): $19.99 (was $27)
-- Hoodies: $29.99 (was $37 / $47)
+  variants-only republish): tees $24.99, hoodies $29.99, crewnecks $25.99.
+- Tees (unisex and women's): $24.99 (was $27)
+- Hoodies: $29.99 (was $37)
 - Crewnecks: $25.99 (was $37)
+- No Signal Long Sleeve Tee and No Signal Sleeve Edition Hoodie deleted 2026-12-01 (Printify + Shopify).
 - Hats, beanies, phone cases: $27
 - Mugs, ornaments: $17
 - Collection trucker hats + beanies: $27
@@ -31,6 +31,7 @@ Facts worth remembering between sessions. Update as things change.
   (front+back print) + $5.35 shipping + $2.47 sales tax; Shopify fee $1.23; profit about $1.80.
 
 ## Sleeve test drop (2026-11-13)
+- 2026-12-01: both sleeve products deleted (owner). Nothing from this drop is left in the store.
 - Horror Club, No Signal (Rise From Ruin removed 2026-11-14): Long Sleeve Tee (Gildan 2400, front + both sleeves, $37, cost $26.63)
   and Sleeve Edition Hoodie (Gildan 18500, back + both sleeves, $47, cost $35.79), SwiftPOD, Black only.
 - Each sleeve print adds about $6.50. Lettering: designs/sleeves (designs/src/render_sleeves.js);

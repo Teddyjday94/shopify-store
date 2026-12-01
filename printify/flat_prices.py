@@ -1,7 +1,7 @@
 """Set one flat price per product type (every size, every colour), then sync it to Shopify.
 
-Tees $19.99, hoodies $29.99, crewnecks $25.99 (owner's call, 2026-12-01).
-Skips any product whose most expensive variant costs more than the new price (it would sell at a loss).
+Tees $24.99, hoodies $29.99, crewnecks $25.99 (owner's call, 2026-12-01).
+Skips "Sleeve" products (being removed) and any product whose most expensive variant costs more than the new price (it would sell at a loss).
 Republishes variants only (images etc. False), like reprice.py, so Shopify keeps titles, tags and photos.
 
     python3 printify/flat_prices.py            # dry run
@@ -14,7 +14,7 @@ import time
 from create_products import Printify
 
 SHOP = 29509655
-TARGETS = {"Tee": 1999, "T-Shirt": 1999, "Hoodie": 2999, "Crewneck": 2599}
+TARGETS = {"Tee": 2499, "T-Shirt": 2499, "Hoodie": 2999, "Crewneck": 2599}
 
 
 def target(title):
@@ -33,7 +33,7 @@ def main(apply):
     todo = []
     for p in products:
         price = target(p["title"])
-        if price is None:
+        if price is None or "Sleeve" in p["title"]:
             continue
         enabled = [v for v in p["variants"] if v["is_enabled"]]
         top_cost = max(v["cost"] for v in enabled)
