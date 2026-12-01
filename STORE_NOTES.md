@@ -19,6 +19,9 @@ Facts worth remembering between sessions. Update as things change.
   Reading Book, Read Wildly, My Happy Place); their crewnecks stay.
 - Profit per item at the new prices (Printify cost + 2.9% + $0.30 fee, shipping excluded): tees ~$12.50-14.50,
   hoodies ~$10.50-12 (front+back ones ~$5.70-7.30), crewnecks ~$9-11.
+- Known small risk, accepted by owner (2026-12-01): during the Holiday Sale (to Dec 17), a free-shipping order of
+  3+ front+back hoodies (Born Ready, Queen Forever, Going With the Flow, Fallen Not Finished, Seasonal Depression)
+  loses ~$3-9; 3 crewnecks in 2XL ~-$0.26. 1-2 items always profit; after the sale every order profits.
 - Hats, beanies, phone cases: $27
 - Mugs, ornaments: $17
 - Collection trucker hats + beanies: $27
