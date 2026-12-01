@@ -15,6 +15,10 @@ Facts worth remembering between sessions. Update as things change.
 - Hoodies: $29.99 (was $37)
 - Crewnecks: $25.99 (was $37)
 - No Signal Long Sleeve Tee and No Signal Sleeve Edition Hoodie deleted 2026-12-01 (Printify + Shopify).
+- 5 old unpublished bookish tees deleted from Printify 2026-12-01 (Please Respect the Plot, Stacked Books, Skeleton
+  Reading Book, Read Wildly, My Happy Place); their crewnecks stay.
+- Profit per item at the new prices (Printify cost + 2.9% + $0.30 fee, shipping excluded): tees ~$12.50-14.50,
+  hoodies ~$10.50-12 (front+back ones ~$5.70-7.30), crewnecks ~$9-11.
 - Hats, beanies, phone cases: $27
 - Mugs, ornaments: $17
 - Collection trucker hats + beanies: $27
