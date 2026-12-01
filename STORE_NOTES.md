@@ -375,10 +375,13 @@ Monster of the Week (held: resembles a trademarked character).
   2.9% + 30c fees; post-Premium costs estimated ~25% above Premium: hoodie ~$20.90, pants ~$29.66):
   $79 no deal ~$15 | $70.60 (20% off pants, current) ~$6.80 | 25% off ~$4.75 | 30% off ~$2.70. With Premium kept add
   ~$10 to each. Owner chose to keep 20% for now.
-- Print Geek (provider 27, Canada) makes 4 hoodies: Moonwood Druid, Lantern Witch, Dragonfall, Post-Credits. US
-  shipping $28.09 first item (+$3.29); Shopify profile "Standard: Print Geek, Hoodie, Sweatshirt" charges customers the
-  same. Any $60+ free-shipping order with one loses ~$13-21. Fix if wanted: move them to SwiftPOD (bp 77 / pp 39,
-  ~$8 shipping). Owner declined for now (2026-11-20).
+- Print Geek hoodies moved to SwiftPOD (2026-12-01, owner's call): Moonwood Druid, Lantern Witch, Dragonfall,
+  Post-Credits were on Print Geek (pp 27, Canada, $28.49 US shipping). Rebuilt on bp 77 / pp 39 with
+  printify/move_printgeek_hoodies.py (same back art filled to 14x16 in, Charcoal -> Dark Heather, S-2XL, $29.99;
+  cost $16.71-18.31, shipping $9.19 first / $13.37 for 3). New Shopify listings took the old handles,
+  descriptions and SEO; photos labeled "<Title> in <Colour>, back print|front|folded" (matched to Printify mockups
+  by thumbnail: printify/match_printify_media.py), Black back first, variant photos per colour, Black first in the
+  picker. Old products deleted (ids in printify/moved_printgeek.json). No Print Geek products remain.
 - Collection hats (2026-11-20): per collection (Side Quest, Elsewhere Signature, Legends Never Die, Born Ready, Urban
   Collection, Female Lead) a "<Name> Trucker Hat" (Yupoong 6606, bp 1446 / pp 99, embroidered front 1200x675, cost
   $13.94 with Premium) and "<Name> Beanie" (Yupoong 1501KC, bp 1691 / pp 99, embroidered cuff 1500x525, $14.05), $27
