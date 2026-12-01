@@ -8,9 +8,13 @@ Facts worth remembering between sessions. Update as things change.
 - Shopify admin domain: g05ctr-0g.myshopify.com (storefront also answers at elsewheresupplyco.myshopify.com)
 - Fulfillment: Printify (shop id 29509655), synced to Shopify
 
-## Pricing (all prices end in 7; 2XL same price as other sizes)
-- Tees (unisex and women's): $27
-- Hoodies: $37
+## Pricing (2XL same price as other sizes)
+- 2026-12-01 owner's call: flat prices for every size and colour (printify/flat_prices.py, Printify + Shopify via
+  variants-only republish): tees $19.99, hoodies $29.99 (Sleeve Edition hoodie included), crewnecks $25.99.
+  No Signal Long Sleeve Tee left at $37: it costs up to $21.93, so $19.99 would lose money.
+- Tees (unisex and women's): $19.99 (was $27)
+- Hoodies: $29.99 (was $37 / $47)
+- Crewnecks: $25.99 (was $37)
 - Hats, beanies, phone cases: $27
 - Mugs, ornaments: $17
 - Collection trucker hats + beanies: $27
