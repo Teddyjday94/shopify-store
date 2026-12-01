@@ -19,6 +19,10 @@ Facts worth remembering between sessions. Update as things change.
   Reading Book, Read Wildly, My Happy Place); their crewnecks stay.
 - Profit per item at the new prices (Printify cost + 2.9% + $0.30 fee, shipping excluded): tees ~$12.50-14.50,
   hoodies ~$10.50-12 (front+back ones ~$5.70-7.30), crewnecks ~$9-11.
+- 20% set wording hidden until Dec 18 (owner, 2026-12-01): homepage sweatpants promo (Gallery theme
+  templates/index.json "sweats") now says "15% off both in the Holiday Sale through Dec 17"; the 6 sweatpants
+  descriptions' "Make it a set" line likewise (old/new lines in printify/sweatpants_desc/set_line.json). Announcement
+  bar's 20% message already starts 2026-12-18. A scheduled reminder (Dec 18, 00:15 ET) restores both.
 - Known small risk, accepted by owner (2026-12-01): during the Holiday Sale (to Dec 17), a free-shipping order of
   3+ front+back hoodies (Born Ready, Queen Forever, Going With the Flow, Fallen Not Finished, Seasonal Depression)
   loses ~$3-9; 3 crewnecks in 2XL ~-$0.26. 1-2 items always profit; after the sale every order profits.
